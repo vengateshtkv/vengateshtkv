@@ -61,7 +61,7 @@ Coming soon! I am building practical IT support and system administration projec
 ## 🤝 Connect With Me
 
 - LinkedIn: https://www.linkedin.com/in/vengateshwarant
-- GitHub: https://github.com/vengateshtkv
+- GitHub: https://github.com/vengateshwaran-t
 
 ---
 
