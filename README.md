@@ -1,68 +1,24 @@
 
-# Hi, I'm Vengateshwaran T 👋
+## 💻 IT Projects & Practical Work
 
-### IT Administrator | IT Support Professional
+Here are some of my hands-on IT administration and support projects:
 
-MCA-qualified IT professional with 6 years of experience in IT support, technical operations, office administration and project coordination.
+### 1. IT Support Troubleshooting Guide
+A practical guide covering Windows troubleshooting, printer support, network issues, and user support.
 
-I currently work at **TUV India Pvt. Ltd.**, supporting the Redevelopment of Rameswaram Railway Station Project.
+[View Project](https://github.com/vengateshwaran-t/it-support-troubleshooting-guide)
 
-## 👨‍💻 About Me
+### 2. Windows Administration with PowerShell
+PowerShell script to collect Windows system information, including OS, CPU, RAM, and uptime.
 
-- 💼 IT Administrator and IT Support Professional
-- 🏢 Currently associated with TUV India Pvt. Ltd.
-- 🎓 Master of Computer Applications (MCA)
-- 💻 Interested in System Administration and Networking
-- 🌐 Open to opportunities in India and UAE
-- 📚 Continuously learning new IT technologies
+[View Project](https://github.com/vengateshwaran-t/windows-administration-powershell)
 
-## 🛠️ Technical Skills
+### 3. PowerShell Network Diagnostics
+PowerShell script to check network adapters, IP configuration, internet connectivity, and DNS.
 
-- Operating Systems: Windows
-- Microsoft Office: Word, Excel, PowerPoint
-- IT Support: Hardware and Software Troubleshooting
-- Business Applications: PMIS, TIIMES, MyBuro Cloud
-- Tools: WinSCP, QuickBooks Enterprise
-- Technical Knowledge: Networking Fundamentals, IT Administration
+[View Project](https://github.com/vengateshwaran-t/powershell-network-diagnostics)
 
-## 💼 Professional Experience
+### 4. IT Asset Management
+A CSV-based asset inventory with PowerShell scripts for asset reporting and warranty expiry checks.
 
-**TUV India Pvt. Ltd.**
-
-Computer Operator cum Stenographer / IT & Office Administration
-
-January 2023 – Present
-
-- IT support and computer troubleshooting
-- Laptop, printer and hardware support
-- Cloud attendance management
-- Project documentation and reporting
-- Office administration and coordination
-- IT asset and inventory management
-
-## 🎓 Education
-
-- MCA – The Oxford College of Engineering, Bangalore (2016–2018)
-- BCA – Caussanel College of Arts and Science (2013–2016)
-
-## 🚀 My Learning Goals
-
-- Windows Server Administration
-- PowerShell Scripting
-- Python Programming
-- Linux Administration
-- Networking and Cybersecurity
-- Cloud Computing
-
-## 📂 My Projects
-
-Coming soon! I am building practical IT support and system administration projects.
-
-## 🤝 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/vengateshwarant
-- GitHub: https://github.com/vengateshwaran-t
-
----
-
-⭐ Thank you for visiting my GitHub profile!
+[View Project](https://github.com/vengateshwaran-t/it-asset-management)
